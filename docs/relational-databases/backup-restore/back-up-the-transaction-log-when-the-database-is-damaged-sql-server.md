@@ -102,7 +102,7 @@ BACKUP DATABASE and BACKUP LOG permissions default to members of the **sysadmin*
   
      This is equivalent to specifying the following [BACKUP](../../t-sql/statements/backup-transact-sql.md) statement:  
   
-     `BACKUP LOG <database_name> TO <backup_device> WITH NORECOVERY`  
+     `BACKUP LOG <database_name> TO <backup_device> WITH NO_TRUNCATE`  
   
     > [!IMPORTANT]  
     >  At restore time, the Restore Database dialog box displays the type of a tail-log backup as **Transaction Log (Copy Only)**.  
